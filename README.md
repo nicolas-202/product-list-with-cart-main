@@ -1,113 +1,113 @@
-# Frontend Mentor - Product list with cart
+# Frontend Mentor - Lista de productos con carrito
 
-![Design preview for the Product list with cart coding challenge](./preview.jpg)
+![Vista previa del diseño del reto Lista de productos con carrito](./preview.jpg)
 
-## Welcome! 👋
+## ¡Bienvenido! 👋
 
-Thanks for checking out this front-end coding challenge.
+Gracias por interesarte en este reto de desarrollo frontend.
 
-[Frontend Mentor](https://www.frontendmentor.io) challenges help you improve your coding skills by building realistic projects.
+Los retos de [Frontend Mentor](https://www.frontendmentor.io) te ayudan a mejorar tus habilidades de programación construyendo proyectos realistas.
 
-**To do this challenge, you need a good understanding of HTML, CSS and JavaScript.**
+**Para realizar este reto, necesitas una buena comprensión de HTML, CSS y JavaScript.**
 
-## The challenge
+## El reto
 
-Your challenge is to build out this product list project that includes a functional cart and get it looking as close to the design as possible.
+Tu reto consiste en construir esta lista de productos con un carrito funcional y conseguir que su apariencia sea lo más parecida posible al diseño.
 
-You can use any tools you like to help you complete the challenge. So, if you have something you'd like to practice, feel free to give it a go.
+Puedes utilizar las herramientas que prefieras para completar el reto. Si hay alguna tecnología que quieras practicar, ¡aprovecha la oportunidad!
 
-We provide the data for the products in a local `data.json` file. So you can use that to populate the UI dynamically if you choose.
+Los datos de los productos están en el archivo local `data.json`. Si lo deseas, puedes utilizarlo para generar dinámicamente el contenido de la interfaz.
 
-Your users should be able to: 
+Los usuarios deben poder:
 
-- Add items to the cart and remove them
-- Increase/decrease the number of items in the cart
-- See an order confirmation modal when they click "Confirm Order"
-- Reset their selections when they click "Start New Order"
-- View the optimal layout for the interface depending on their device's screen size
-- See hover and focus states for all interactive elements on the page
+- Agregar productos al carrito y eliminarlos.
+- Aumentar y disminuir la cantidad de productos en el carrito.
+- Ver una ventana modal de confirmación al hacer clic en "Confirm Order" («Confirmar pedido»).
+- Restablecer sus selecciones al hacer clic en "Start New Order" («Iniciar un nuevo pedido»).
+- Ver una distribución adecuada de la interfaz según el tamaño de la pantalla de su dispositivo.
+- Ver estados al pasar el cursor (hover) y al recibir el foco (focus) en todos los elementos interactivos de la página.
 
-### Want some support on the challenge? 
+### ¿Necesitas ayuda con el reto?
 
-[Join our community](https://www.frontendmentor.io/community) and ask questions in the **#help** channel.
+[Únete a nuestra comunidad](https://www.frontendmentor.io/community) y haz tus preguntas en el canal **#help**.
 
-## Where to find everything
+## Dónde encontrar los recursos
 
-Your task is to build out the project to the designs inside the `/design` folder. You will find both a mobile and a desktop version of the design. 
+Debes construir el proyecto siguiendo los diseños de la carpeta `/design`. Encontrarás versiones para móvil y escritorio.
 
-The designs are in JPG static format. Using JPGs will mean that you'll need to use your best judgment for styles such as `font-size`, `padding` and `margin`. 
+Los diseños son imágenes estáticas en formato JPG. Por eso, tendrás que utilizar tu criterio para determinar estilos como `font-size`, `padding` y `margin`.
 
-If you would like the Figma design file to gain experience using professional tools and build more accurate projects faster, you can [subscribe as a PRO member](https://www.frontendmentor.io/pro).
+Si quieres acceder al archivo de diseño de Figma para practicar con herramientas profesionales y construir proyectos más precisos en menos tiempo, puedes [suscribirte como miembro PRO](https://www.frontendmentor.io/pro).
 
-All the required assets for this project are in the `/assets` folder. The images are already exported for the correct screen size and optimized.
+Todos los recursos necesarios para este proyecto están en la carpeta `/assets`. Las imágenes ya están optimizadas y exportadas para los tamaños de pantalla correspondientes.
 
-We also include variable and static font files for the required fonts for this project. You can choose to either link to Google Fonts or use the local font files to host the fonts yourself. Note that we've removed the static font files for the font weights that aren't needed for this project.
+También se incluyen archivos de fuentes variables y estáticas para las tipografías del proyecto. Puedes enlazar las fuentes desde Google Fonts o utilizar los archivos locales para alojarlas tú mismo. Se han eliminado los archivos de fuentes estáticas correspondientes a los grosores que no se necesitan.
 
-There is also a `style-guide.md` file containing the information you'll need, such as color palette and fonts.
+El archivo `style-guide.md` contiene información necesaria, como la paleta de colores y las tipografías.
 
-## Using AI coding assistants
+## Uso de asistentes de programación con IA
 
-We've included two files to help you if you're using AI coding assistants (like Claude, GitHub Copilot, Cursor, etc.) while working on this challenge:
+Se incluyen dos archivos para ayudarte si utilizas asistentes de programación con IA, como Claude, GitHub Copilot o Cursor, durante el reto:
 
-- `AGENTS.md` - Contains detailed instructions for AI assistants on how to help you with this challenge. It's tailored to this challenge's difficulty level, so the AI will provide guidance appropriate to your learning stage—offering more support for beginner challenges and encouraging more independence on advanced ones.
-- `CLAUDE.md` - A pointer file that directs Claude-based tools to the AGENTS.md instructions.
+- `AGENTS.md`: contiene instrucciones detalladas sobre cómo deben ayudarte los asistentes de IA. Está adaptado a la dificultad del reto para ofrecer orientación adecuada a tu etapa de aprendizaje: más apoyo en retos iniciales y mayor independencia en los avanzados.
+- `CLAUDE.md`: dirige a las herramientas basadas en Claude a las instrucciones de `AGENTS.md`.
 
-**How to use them:** You don't need to do anything! These files are automatically detected by most AI coding tools. The AI will read them and adjust its behavior to be a better learning partner—guiding you toward solutions rather than just giving you the answers.
+**Cómo utilizarlos:** ¡No necesitas hacer nada! La mayoría de las herramientas de programación con IA detectan estos archivos automáticamente. La IA los leerá y adaptará su comportamiento para acompañar tu aprendizaje, orientándote hacia las soluciones en lugar de darte directamente las respuestas.
 
-**Note:** These files are designed to help you *learn*, not to do the work for you. The AI is instructed to ask questions, give hints, and explain concepts rather than writing complete solutions.
+**Nota:** Estos archivos están diseñados para ayudarte a *aprender*, no para hacer el trabajo por ti. Las instrucciones indican que la IA debe hacer preguntas, dar pistas y explicar conceptos en lugar de escribir soluciones completas.
 
-## Building your project
+## Desarrollo del proyecto
 
-Feel free to use any workflow that you feel comfortable with. Below is a suggested process, but do not feel like you need to follow these steps:
+Puedes utilizar el flujo de trabajo que te resulte más cómodo. A continuación se propone un proceso, pero no es obligatorio seguir estos pasos:
 
-1. Initialize your project as a public repository on [GitHub](https://github.com/). Creating a repo will make it easier to share your code with the community if you need help. If you're not sure how to do this, [have a read-through of this Try Git resource](https://try.github.io/).
-2. Configure your repository to publish your code to a web address. This will also be useful if you need some help during a challenge as you can share the URL for your project with your repo URL. There are a number of ways to do this, and we provide some recommendations below.
-3. Look through the designs to start planning out how you'll tackle the project. This step is crucial to help you think ahead for CSS classes to create reusable styles.
-4. Before adding any styles, structure your content with HTML. Writing your HTML first can help focus your attention on creating well-structured content.
-5. Write out the base styles for your project, including general content styles, such as `font-family` and `font-size`.
-6. Start adding styles to the top of the page and work down. Only move on to the next section once you're happy you've completed the area you're working on.
+1. Crea un repositorio público para tu proyecto en [GitHub](https://github.com/). Esto facilita compartir el código con la comunidad si necesitas ayuda. Si no sabes cómo hacerlo, consulta [este recurso de Try Git](https://try.github.io/).
+2. Configura la publicación del proyecto en una dirección web. Así podrás compartir tanto la URL del sitio como la del repositorio si necesitas ayuda durante el reto. Más abajo encontrarás algunas recomendaciones para hacerlo.
+3. Revisa los diseños y planifica cómo abordarás el proyecto. Este paso es importante para anticipar las clases CSS y crear estilos reutilizables.
+4. Antes de añadir estilos, estructura el contenido con HTML. Escribir primero el HTML te ayuda a concentrarte en una buena organización del contenido.
+5. Define los estilos base del proyecto, incluidos estilos generales como `font-family` y `font-size`.
+6. Añade estilos desde la parte superior de la página hacia abajo. Avanza a la siguiente sección cuando estés satisfecho con la que estás trabajando.
 
-## Deploying your project
+## Publicación del proyecto
 
-As mentioned above, there are many ways to host your project for free. Our recommended hosts are:
+Existen muchas formas de alojar tu proyecto gratuitamente. Recomendamos:
 
 - [GitHub Pages](https://pages.github.com/)
 - [Vercel](https://vercel.com/)
 - [Netlify](https://www.netlify.com/)
 
-You can host your site using one of these solutions or any of our other trusted providers. [Read more about our recommended and trusted hosts](https://www.frontendmentor.io/guides/hosting-your-solution).
+Puedes alojar tu sitio en estas plataformas o en otros proveedores de confianza. [Consulta más información sobre los servicios de alojamiento recomendados](https://www.frontendmentor.io/guides/hosting-your-solution).
 
-## Create a custom `README.md`
+## Crea un `README.md` personalizado
 
-We strongly recommend overwriting this `README.md` with a custom one. We've provided a template inside the [`README-template.md`](./README-template.md) file in this starter code.
+Te recomendamos sustituir este `README.md` por uno personalizado. El código inicial incluye una plantilla en [`README-template.md`](./README-template.md).
 
-The template provides a guide for what to add. A custom `README` will help you explain your project and reflect on your learnings. Please feel free to edit our template as much as you like.
+La plantilla te orienta sobre qué información incluir. Un `README` personalizado te permite explicar tu proyecto y reflexionar sobre lo aprendido. Puedes modificar la plantilla tanto como quieras.
 
-Once you've added your information to the template, delete this file and rename the `README-template.md` file to `README.md`. That will make it show up as your repository's README file.
+Una vez que hayas completado la plantilla con tu información, elimina este archivo y cambia el nombre de `README-template.md` a `README.md`. Así se mostrará como el README del repositorio.
 
-## Submitting your solution
+## Entrega de tu solución
 
-Submit your solution on the platform for the rest of the community to see. Follow our ["Complete guide to submitting solutions"](https://www.frontendmentor.io/guides/how-to-submit-solutions) for tips on how to do this.
+Publica tu solución en la plataforma para que la comunidad pueda verla. Consulta la [guía completa para enviar soluciones](https://www.frontendmentor.io/guides/how-to-submit-solutions) para saber cómo hacerlo.
 
-Remember, if you're looking for feedback on your solution, be sure to ask questions when submitting it. The more specific and detailed you are with your questions, the higher the chance you'll get valuable feedback from the community.
+Si buscas comentarios sobre tu solución, incluye preguntas al enviarla. Cuanto más específicas y detalladas sean, más probable será que recibas respuestas útiles de la comunidad.
 
-## Sharing your solution
+## Comparte tu solución
 
-There are multiple places you can share your solution:
+Puedes compartir tu solución en distintos lugares:
 
-1. Share your solution page in the **#finished-projects** channel of our [community](https://www.frontendmentor.io/community). 
-2. Share on [X (formerly Twitter)](https://x.com/frontendmentor) and mention **@frontendmentor**, including the repo and live URLs in your post. We'd love to take a look at what you've built and help share it around.
-3. Share your solution on [LinkedIn](https://www.linkedin.com/company/frontend-mentor/).
-4. Blog about your experience building your project. Writing about your workflow, technical choices, and talking through your code is a brilliant way to reinforce what you've learned. Great platforms to write on are [dev.to](https://dev.to/), [Hashnode](https://hashnode.com/), and [CodeNewbie](https://community.codenewbie.org/).
+1. Comparte la página de tu solución en el canal **#finished-projects** de nuestra [comunidad](https://www.frontendmentor.io/community).
+2. Publícala en [X (antes Twitter)](https://x.com/frontendmentor) y menciona a **@frontendmentor**, incluyendo los enlaces al repositorio y al sitio publicado. Nos encantará ver lo que has construido y ayudar a difundirlo.
+3. Comparte tu solución en [LinkedIn](https://www.linkedin.com/company/frontend-mentor/).
+4. Escribe sobre tu experiencia desarrollando el proyecto. Explicar tu flujo de trabajo, tus decisiones técnicas y tu código es una excelente forma de reforzar lo aprendido. Puedes utilizar plataformas como [dev.to](https://dev.to/), [Hashnode](https://hashnode.com/) y [CodeNewbie](https://community.codenewbie.org/).
 
-We provide templates to help you share your solution once you've submitted it on the platform. Please do edit them and include specific questions when you're looking for feedback. 
+Proporcionamos plantillas para ayudarte a compartir tu solución después de enviarla a la plataforma. Adáptalas e incluye preguntas concretas si buscas comentarios.
 
-The more specific you are with your questions the more likely it is that another member of the community will give you feedback.
+Cuanto más específicas sean tus preguntas, más probable será que otro miembro de la comunidad te responda.
 
-## Got feedback for us?
+## ¿Tienes comentarios para nosotros?
 
-We love receiving feedback! We're always looking to improve our challenges and our platform. So if you have anything you'd like to mention, please email hi[at]frontendmentor[dot]io.
+¡Nos encanta recibir comentarios! Siempre buscamos mejorar los retos y la plataforma. Si quieres comentarnos algo, escribe a hi[arroba]frontendmentor[punto]io.
 
-This challenge is completely free. Please share it with anyone who will find it useful for practice.
+Este reto es completamente gratuito. Compártelo con cualquier persona a la que le pueda servir para practicar.
 
-**Have fun building!** 🚀
+**¡Disfruta desarrollándolo!** 🚀
