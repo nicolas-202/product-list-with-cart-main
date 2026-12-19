@@ -6,7 +6,7 @@ function App() {
     <>
       <main>
         <section> {/* Div para las tarjetas de los productos */} 
-          <h1>Desserts</h1>
+          <h1 className='Titulo'>Desserts</h1>
           <ProductCard/>
         </section>
 
