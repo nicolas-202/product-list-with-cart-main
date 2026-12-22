@@ -23,7 +23,3 @@ body{
 button, input{
     font: inherit;
 }
-
-main{
-    padding: 24px;
-}

@@ -1,0 +1,57 @@
+
+.productImg{
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+.imgDiv{
+    position: relative;
+}
+
+.addToCartBtn{
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%, 50%);
+    border-radius: 9999px;
+    border: solid 1px var(--Red);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px ;
+    background-color: var(--Rose-50);
+}
+
+.infoDiv{
+    padding-top: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.productCategory{
+    margin: 0;
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--Rose-400);
+}
+
+.productName{
+    margin: 0;
+    font-size: 16px;
+    color: var(--Rose-900);
+    font-weight: 700;
+}
+
+.productPrice{
+    margin: 0;
+    font-size: 16px;
+    color: var(--Red);
+    font-weight: 600;
+}
+
+.productCard{
+    margin-top: 16px;
+}
