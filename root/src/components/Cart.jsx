@@ -2,9 +2,14 @@ import './Cart.css'
 import CartItem from './CartItem'
 
 function Cart(props){
+
+    const total = props.items.reduce((acc,item)=>{
+        return(acc + item.quantity) 
+    },0)
+    
     return(
         <section className='cartDiv'> 
-        <h2 className="cartTitle">Your Cart ({props.items.length})</h2>
+        <h2 className="cartTitle">Your Cart ({total})</h2>
         {props.items.length === 0 && (
             <div className="cartEmpty">
             <img src="/assets/images/illustration-empty-cart.svg" alt=""/>
